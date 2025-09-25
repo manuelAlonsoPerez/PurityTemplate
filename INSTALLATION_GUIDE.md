@@ -26,6 +26,7 @@ When prompted:
 Then create the Joomla database:
 
 ```bash
+
 # Access MySQL with the password you set
 mysql -u root -p
 
@@ -41,7 +42,7 @@ EXIT;
 
 ```bash
 # Copy all Joomla files to Apache's web directory
-sudo cp -r /home/lolou/Joomla-Purity-Sample-J4/* /var/www/html/
+sudo cp -r /home/lolou/PurityTemplate/* /var/www/html/
 
 # Set proper ownership
 sudo chown -R www-data:www-data /var/www/html/
